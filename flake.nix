@@ -9,9 +9,7 @@
       let
         pkgs = nixpkgs.legacyPackages.${system};
         nodePkg = pkgs.nodejs_26;
-        pnpmPkg = pkgs.pnpm_12.overrideAttrs {
-          nodejs = nodePkg;
-        };
+        pnpmPkg = pkgs.pnpm_12;
         corepackShim = pkgs.writeShellScriptBin "corepack" ''
           case "$1" in
             pnpm|pnpm@*) shift ;;
