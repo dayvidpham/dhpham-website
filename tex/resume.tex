@@ -1,0 +1,234 @@
+\documentclass[letterpaper,10pt]{article}
+
+% --- Fonts and formatting ---
+\usepackage[scaled]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+
+% --- Packages ---
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+\input{glyphtounicode}
+
+% Vibrant professional blue
+\definecolor{brandcolor}{HTML}{005678}
+
+% Header style tweaks
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting (blue headers + blue rule)
+\titleformat{\section}{
+  \vspace{-5pt}\scshape\raggedright\large\color{brandcolor}
+}{}{0em}{}[\color{brandcolor}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+% --- Custom Commands ---
+\newcommand{\resumeItem}[1]{
+  \item{{#1 \vspace{-2pt}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{#3} & \textit{#4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubheadingWithLink}[5]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{\href{#5}{#1}} \,\href{#5}{\faExternalLink*} & #2 \\
+      \textit{#3} & \textit{#4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+% {name}{description}{optional URL}
+\newcommand{\resumeProjectHeading}[3]{
+  \vspace{-1.5pt}\item
+    \begin{tabular*}{\textwidth}[t]{@{}p{\textwidth}@{}}
+      \textbf{\if\relax\detokenize{#3}\relax #1\else\href{#3}{#1} \,\href{#3}{\textcolor{brandcolor}{\faLink}}\fi} \\
+      \multicolumn{1}{@{}p{\textwidth}@{}}{\small #2}
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in, label=\raisebox{0.3ex}{\tiny$\bullet$}, labelsep=0.3em, itemsep=2pt, topsep=3pt, parsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumePublicationListStart}{\begin{itemize}[leftmargin=0in, label={}, itemsep=1pt, topsep=2pt, parsep=0pt]}
+
+\begin{document}
+
+%======================
+%       HEADER
+%======================
+\begin{center}
+  {\Huge \bfseries David Huu Pham}
+\end{center}
+
+\vspace{-8pt}
+
+\noindent
+\begin{minipage}[t]{0.35\textwidth}
+  \raggedright
+  Canadian Citizen $|$ TN1 and US J-1 Eligible\\
+  \href{mailto:davidpham.tech@gmail.com}{\textcolor{brandcolor}{Email: davidpham.tech@gmail.com}}
+\end{minipage}%
+\begin{minipage}[t]{0.30\textwidth}
+  \centering
+  \href{https://dhpham.com}{\textcolor{brandcolor}{Website: dhpham.com}}
+\end{minipage}%
+\begin{minipage}[t]{0.35\textwidth}
+  \raggedleft
+  \href{https://www.linkedin.com/in/dhpham-software/}{\textcolor{brandcolor}{LinkedIn: dhpham-software}}\\
+  \href{https://github.com/dayvidpham}{\textcolor{brandcolor}{GitHub: dayvidpham}}
+\end{minipage}
+
+%\vspace{4pt}
+%\hrule
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Master of Science, Computing Science --- Artificial Intelligence}{May 2025 -- Present}
+    {Simon Fraser University}{Burnaby, BC}
+    \resumeItemListStart
+      \resumeItem{Thesis: modeling data-consent ecosystems for data-related collective action using large-scale agent-based simulation}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Bachelor of Science, Computer Science \& Statistics Double Major --- AI Concentration}{Jun 2024}
+    {Simon Fraser University}{Burnaby, BC}
+
+  \resumeSubHeadingListEnd
+
+%-----------PUBLICATIONS-----------
+\section{Publications \href{https://scholar.google.ca/citations?user=lA-aJe0AAAAJ}{\textcolor{brandcolor}{\faExternalLink*}}}
+  \resumePublicationListStart
+    \resumeItem{\textbf{D. H. Pham}, et al. \textit{What if We All Just Submit the Transcripts? Provenance and Auditability for AI-Native Research Processes}. NeurIPS 2026 Workshop on AI-Native Academia: Authorship, Peer Review, and Conference Governance under AI.}
+    \resumeItem{P. Zhao, \textbf{D. H. Pham} (co-first author), N. Vincent. \textit{Mechanism Plausibility in Generative Agent-Based Modeling}. FAccT 2026.}
+    \resumeItem{J. Tan, N. Vincent, K. Elkins, M. Sahlgren, J. Low, \textbf{D. Pham}, et al. \textit{If open source is to win, it must go public}. ICML 2026.}
+    \resumeItem{\textbf{D. H. Pham}, H. Precel, E. Tursman, B. Cavello, F. Jure, N. Vincent. \textit{Benchmarks 101}. NeurIPS 2025 Education Program.}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Founder}{Jan 2026 -- Present}
+      {Peasant Labs \href{https://peasantlabs.org}{\textcolor{brandcolor}{\faExternalLink*}}}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Created \textbf{open-source, self-hostable} cloud platform on Railway for users to \textbf{redact and share} Claude Code, Codex, and Cursor transcripts, enabling \textbf{transparency and observability} of agentic engineering and open research processes}
+        \resumeItem{Built a \textbf{multithreaded ETL pipeline} that ingests, indexes, and analyzes \textbf{10+ GB} of agent sessions into local SQLite databases in \textbf{5 minutes}, several times faster than other solutions}
+        %\resumeItem{Analyzed agent sessions to mapped them to Git commits and GitHub pull requests, providing full data provenance of open-source contributions and enabling open research processes}
+        %\resumeItem{Implemented user data collectives where users can join, share agent sessions at different visibility, access levels, and licenses while also supporting data deletion requests}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Research Assistant}{Sept 2024 -- Apr 2025}
+      {Dr. Nicholas Vincent, PaDComp Research Group, Simon Fraser University}{Burnaby, BC}
+      \resumeItemListStart
+        \resumeItem{Built massively parallel, fully-reproducible Python simulation of users in social media platform, making it \textbf{1,000x faster} and able to model decisions of \textbf{160M users} by using NumPy, Polars, GPU-accelerated cuDF, Ray, Apache Arrow, and Apache Parquet}
+        \resumeItem{Implemented supercomputer integration to allow \textbf{efficient scaling} of simulation runs as Slurm jobs, running on Canada's \textbf{fastest academic supercomputer} Fir, fully utilizing an entire node with 192 CPU cores and 768 GiB RAM}
+        %\resumeItem{Designed data pipeline to reproducibly persist simulation parameters, outputs, and random seeds on local and remote clusters}
+        %\resumeItem{Researched empirical data scaling laws for recommender systems and LLMs, grounding sim parameters in real behaviour}
+      \resumeItemListEnd
+      
+    \resumeSubheading
+      {Software Engineer Intern}{Sept 2023 -- Apr 2024}
+      {Mastercard}{Vancouver, BC}
+      \resumeItemListStart
+        \resumeItem{Built a Java CRUD API infront of Cassandra DB, reaching \textbf{90\%+ test coverage} with integration and unit tests}
+        \resumeItem{Containerized legacy monolith, deploying the \textbf{first AWS ECS microservice in the org} using TypeScript CDK and CloudFormation for maintainable infra; complete with Jenkins CI/CD pipeline for automated test, image build, and ECS deploys}
+        %\resumeItem{Automated test, image build, and ECS deployment in Jenkins CI/CD, removing \textbf{100\%} of manual release steps and saving hours per release}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Full-Stack Engineer Intern}{Jan 2021 -- Aug 2021}
+      {Solaires Entreprises Inc.}{Victoria, BC}
+      \resumeItemListStart
+        %\resumeItem{Led the project end to end and owned the architecture, from stack selection through delivery}
+        \resumeItem{Architected and built \textbf{entire full-stack distributed application} with an Node.js/TypeScript backend API and web dashboard with Google OAuth2 login, letting users control IoT devices over MQTT, storing events and sensor history with PostgreSQL}
+        \resumeItem{Built \textbf{company's first} GitLab CI/CD pipeline to allow maintainable and fast agile development while retaining stability, complete with an automated test suite and Docker images standardizing dev, test, and prod envs}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Head Developer}{Aug 2024 -- Present}
+      {SFU Robot Soccer Club \href{https://gitlab.com/sfurs/software}{\textcolor{brandcolor}{\faExternalLink*}}}{Burnaby, BC}
+      \resumeItemListStart
+        \resumeItem{Led C++ development of team's \textbf{robot control software}, integrating BehaviourTree library with custom event-driven architecture for \textbf{easily configurable} strategies, and designed \textbf{conflict-free, multi-agent} path planning using D* Lite and CBS}
+        \resumeItem{Implemented new MuJoCo C++ simulator for \textbf{faster, realistic physics}, used in Python \textbf{RL training pipeline} through pybind11}
+        %\resumeItem{Added protobuf serialization of world-state time series for game analytics, and refactored the behavior-tree manager with tests for geometry, planning, and game logs}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {TraceBench \href{https://github.com/dayvidpham/TraceBench}{\textcolor{brandcolor}{\faExternalLink*}}}
+      {AI benchmark to measure effect of past coding agent transcripts on coding performance within a given repo, across three harnesses}
+      {}
+      %\resumeItemListStart
+      %  \resumeItem{Built an end-to-end PPO pipeline for a T1 humanoid soccer player in Isaac Lab and RSL-RL, training \textbf{98M} transitions across \textbf{16} environments with curriculum stages and resumable checkpoints}
+      %  \resumeItem{Designed a per-command curriculum with a ledger-driven skill ladder and evaluation criteria for velocity error, heading drift, cross-track error, and falls; best policy passed \textbf{3 of 6} commands with zero falls}
+      %  \resumeItem{Exported ONNX policies with parity checks and added opt-in CPU/CUDA profiling}
+      %\resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+    %\resumeProjectHeading
+    %  {Humanoid Robot Soccer: RL Pipeline}
+    %  {End-to-end PPO training and evaluation pipeline for a T1 humanoid soccer player}
+    %  {}
+    %  \resumeItemListStart
+    %    \resumeItem{Built an end-to-end PPO pipeline for a T1 humanoid soccer player in Isaac Lab and RSL-RL, training \textbf{98M} transitions across \textbf{16} environments with curriculum stages and resumable checkpoints}
+    %    \resumeItem{Designed a per-command curriculum with a ledger-driven skill ladder and evaluation criteria for velocity error, heading drift, cross-track error, and falls; best policy passed \textbf{3 of 6} commands with zero falls}
+    %    %\resumeItem{Exported ONNX policies with parity checks and added opt-in CPU/CUDA profiling}
+    %  \resumeItemListEnd
+    %\resumeSubHeadingListEnd
+
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0in, label={}]
+  {\item{
+    \textbf{Languages:} Python, R, SQL, C/C++, Java, TypeScript, MATLAB, LaTeX \\
+    \textbf{ML \& Statistics:} PyTorch, scikit-learn, NumPy, Apache Spark, Apache Hadoop, tidyverse, ggplot2, matplotlib \\
+    \textbf{Simulation \& Robotics:} Isaac Lab, RSL-RL, MuJoCo, grSim, Gymnasium \\
+    \textbf{Engineering:} Docker, Apptainer, AWS (EC2, ECS), Nix/NixOS, GitLab CI/CD, SQLite, PostgreSQL \\
+    \textbf{Research:} scaling laws, agent-based modeling, recommender systems, computer vision, statistics
+  }}
+\end{itemize}
+
+\end{document}
